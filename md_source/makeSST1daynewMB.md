@@ -1,0 +1,44 @@
+# makeSST1daynewMB.py
+
+## Description
+
+makeSST1daynewMB for modisgf  (MB datasets) combines swaths from the relevant netcdf
+    files in dataDir based on year and doy.  The files span a two day
+    period, doy and doy+1, but for different hours.
+
+    The Chla data are read from the L2 netcdf4 files, and then written in binary format to a file
+    to be processed by the GMT command xyz2grd.
+
+    The resulting .grd file is masked using /u00/chump/chump_apply_mask
+    .grd files are converted to CF netcdf using roylib.grd2netcdf, and
+    sent to the servers using roylib.send_to_servers
+
+## Usage
+
+```bash
+python makeSST1daynewMB.py  dataDir workDir year doy
+```
+
+## Arguments
+
+| Argument | Description |
+|----------|-------------|
+| `dataDir` | Location of datasets to be processed |
+| `workDir` | Directory for writing temporary files |
+| `year` | year of data to be processed |
+| `doy` | day of year of data to be processed |
+
+## Dependencies
+
+```
+chain.from_iterable, datetime.datetime, datetime.date, datetime.timedelta,
+    glob.glob, netCDF4.Dataset,
+    numpy.add, numpy.divide,  numpy.hstack
+    numpy.nanmax, numpy.nanmin,
+    numpy.squeeze, , numpy.subtract,  numpy.zeros,
+    numpy.ma.array,
+    os.chdir,  os.system, re.search,
+    roylib.grd2netcdf1, roy.lib.isleap, roylib.makeNetcdf, roylib.meanvar,
+    roylib.myReshape, roylib.send_to_servers,
+    shutil.copyfile, sys.argv
+```
