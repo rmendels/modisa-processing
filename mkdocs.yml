@@ -6,20 +6,30 @@ docs_dir: md_source
 nav:
   - Home: index.md
   - Scripts:
-      - CompMBChla: CompMBChla.md
-      - CompMBChlamDay: CompMBChlamDay.md
-      - CompMBSST: CompMBSST.md
-      - CompMBSSTmDay: CompMBSSTmDay.md
-      - CompMWChla: CompMWChla.md
-      - CompMWChlamDay: CompMWChlamDay.md
-      - CompMWSST: CompMWSST.md
-      - CompMWSSTmDay: CompMWSSTmDay.md
-      - makeChla1daynewMB: makeChla1daynewMB.md
-      - makeChla1daynewMW: makeChla1daynewMW.md
-      - makeSST1daynewMB: makeSST1daynewMB.md
-      - makeSST1daynewMW: makeSST1daynewMW.md
-      - newGetModis: newGetModis.md
-      - roylib: roylib.md
-
+      - Library:
+          - roylib: roylib.md
+      - General:
+          - newGetModis: newGetModis.md
+      - MB:
+          - Chla:
+              - makeChla1daynewMB: makeChla1daynewMB.md
+              - CompMBChla: CompMBChla.md
+              - CompMBChlamDay: CompMBChlamDay.md
+          - SST:
+              - makeSST1daynewMB: makeSST1daynewMB.md
+              - CompMBSST: CompMBSST.md
+              - CompMBSSTmDay: CompMBSSTmDay.md
+      - MW:
+          - Chla:
+              - makeChla1daynewMW: makeChla1daynewMW.md
+              - CompMWChla: CompMWChla.md
+              - CompMWChlamDay: CompMWChlamDay.md
+          - SST:
+              - makeSST1daynewMW: makeSST1daynewMW.md
+              - CompMWSST: CompMWSST.md
+              - CompMWSSTmDay: CompMWSSTmDay.md
 theme:
   name: material
+  features:
+    - navigation.sections
+    - navigation.expand
